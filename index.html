@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#171c19" />
+  <title>2027 운의 조각 — 나를 위한 신년 리딩</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="site-shell">
+    <header class="header"><a class="brand" href="#top" aria-label="운의 조각 홈"><span class="brand-symbol">✳</span> 운의 조각</a><span class="header-note">A LITTLE GUIDE FOR YOUR YEAR</span><span class="header-year">2027 EDITION <span>✳</span></span></header>
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy"><div class="edition"><span class="edition-dot"></span> 2027 NEW YEAR READING</div><h1 id="hero-title">올해의 나는<br><em>어떤 장면</em>을<br>만나게 될까?</h1><p class="hero-description">타고난 기질과 나다운 성향을 한데 모아,<br>2027년의 가능성을 가볍게 들여다봐요.</p><a class="hero-link" href="#reading-form">나의 운세 살펴보기 <span>↗</span></a></div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><span class="art-star star-one">✳</span><span class="art-star star-two">✦</span><span class="art-star star-three">✳</span><div class="planet"><div class="planet-inner"><span>YOUR YEAR,</span><strong>YOUR<br>STORY<span>.</span></strong><small>MADE OF MANY POSSIBILITIES</small></div></div><div class="art-caption">A YEAR TO<br><b>MAKE YOURS.</b></div><span class="art-number">27<br>✳</span></div>
+        <div class="hero-bottom"><span>당신의 새로운 한 해를 위한 작은 힌트</span><span>SCROLL TO DISCOVER ↓</span></div>
+      </section>
+      <section class="reading-section" id="reading-form"><div class="section-intro"><div><span class="section-kicker">LET'S GET TO KNOW YOU <span>✳</span></span><h2>당신에 대해<br>알려주세요<span>.</span></h2></div><p>몇 가지 조각을 모아<br>당신만의 2027년을 그려볼게요.</p></div>
+        <form id="fortune-form" class="form-card"><div class="form-top"><div><span class="form-label">YOUR DETAILS</span><h3>나의 정보 입력하기</h3></div><span class="form-flower">✳</span></div><div class="form-grid"><div class="field"><label for="birthdate">생년월일 <span>필수</span></label><input id="birthdate" name="birthdate" type="date" min="1900-01-01" max="2026-12-31" required /><p>양력 생년월일을 입력해주세요.</p></div><div class="field time-field"><label for="birthtime">출생시간 <span>선택</span></label><input id="birthtime" name="birthtime" type="time" /><p>모르시면 비워두셔도 괜찮아요.</p></div><fieldset class="field gender-field"><legend>성별 <span>필수</span></legend><div class="segmented"><label><input type="radio" name="gender" value="여성" required /><span>여성</span></label><label><input type="radio" name="gender" value="남성" /><span>남성</span></label></div></fieldset><div class="field mbti-field"><label for="mbti">MBTI <span>필수</span></label><div class="select-wrap"><select id="mbti" name="mbti" required><option value="" disabled selected>나의 MBTI를 선택해주세요</option><option>INTJ</option><option>INTP</option><option>ENTJ</option><option>ENTP</option><option>INFJ</option><option>INFP</option><option>ENFJ</option><option>ENFP</option><option>ISTJ</option><option>ISFJ</option><option>ESTJ</option><option>ESFJ</option><option>ISTP</option><option>ISFP</option><option>ESTP</option><option>ESFP</option></select></div></div></div><button class="submit-button" type="submit"><span>나의 2027년 만나보기</span><span aria-hidden="true">↗</span></button><p class="privacy-note">✳ 입력한 정보는 저장되거나 전송되지 않아요.</p></form>
+        <div class="side-note"><span>GOOD THINGS<br>ARE COMING</span><span>✴</span></div>
+      </section>
+      <section id="result" class="result-section" hidden aria-live="polite" tabindex="-1"><div class="result-heading"><div><span class="section-kicker">A LITTLE NOTE FOR YOU <span>✳</span></span><h2>당신의 2027년<span>.</span></h2></div><button id="edit-button" class="edit-button" type="button">다시 입력하기 ↗</button></div><div class="result-main"><div class="result-summary"><span class="result-overline">YOUR 2027 KEYWORD</span><div id="result-icon" class="result-icon">✳</div><span id="result-keyword" class="keyword"></span><h3 id="result-title"></h3><p id="result-profile" class="result-profile"></p></div><div class="result-content"><div class="result-block"><span>THE BIG PICTURE</span><h4>올해의 흐름</h4><p id="result-overview"></p></div><div class="result-block"><span>WORK &amp; GROWTH</span><h4>일과 성장</h4><p id="result-work"></p></div><div class="result-block"><span>LOVE &amp; CONNECTION</span><h4>사람과 관계</h4><p id="result-love"></p></div><div class="result-tip"><span>✳ &nbsp; A LITTLE REMINDER</span><p id="result-tip"></p></div></div></div><p class="result-disclaimer">이 결과는 생년월일, 출생시간과 MBTI를 바탕으로 구성한 재미있는 신년 리딩이에요. 정통 사주 명식 계산을 통한 풀이가 아니며, 중요한 결정은 충분한 정보를 바탕으로 내려주세요.</p></section>
+      <section class="closing"><span>✳</span><p>어떤 한 해가 펼쳐지든,<br><strong>당신의 이야기는 당신답게.</strong></p><span>HERE'S TO YOUR 2027 ↗</span></section>
+    </main><footer><a class="brand" href="#top"><span class="brand-symbol">✳</span> 운의 조각</a><p>당신의 매일에 작은 영감을.</p><span>© 2027 운의 조각</span></footer>
+  </div><script src="script.js"></script>
+</body></html>
